@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Friday deployments are just Russian roulette, except every "
-    "chamber is loaded and your weekend is the bullet."
+    "I deployed on Friday because the bugs deserve a long weekend too. "
+    "They've already invited their cousins."
 )
 LIMIT = 140
 
